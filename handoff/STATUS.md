@@ -4,6 +4,10 @@ Data: 18/12/2026. Fase: **0 — pesquisa normativa**. Situação: documentação
 
 Próxima ação para Claude: conferir fontes oficiais; criar `docs/legal/rules-matrix.md` com atos específicos e vigência; abrir PR; apontar lacunas/questões de enquadramento coletivo. Não implementar 5x2 como obrigação legal universal sem comprovação vigente.
 
+## Registro de decisões
+
+- 18/12/2026 (Daÿse, via Sol): recorte de público refinado e registrado em `docs/PRODUCT.md` e no README — DayScale é especificamente para o comércio, até 10 funcionários; persona de marketing e de desenho: pequeno comércio de rua, 3 a 10 funcionários CLT, aberto seis ou sete dias, sem RH. Produto aceita desde 1 funcionário; restaurante/salão só como modelos; sem abrir para clínica, hotel ou indústria sem nova decisão.
+
 Modelo de atualização a cada entrega:
 - Data/agente:
 - Issue/PR e commits:
